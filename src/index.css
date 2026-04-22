@@ -1,0 +1,38 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: fit-content;
+}
+#root {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow-y: hidden;
+}
+
+/* Remove scrollbar space (optional) */
+body {
+  overflow-x: hidden;
+}
+footer{
+  margin-bottom: 0rem !important;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+footer p{
+  color: #fff;
+  font-size: 1.2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
